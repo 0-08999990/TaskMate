@@ -80,5 +80,35 @@ TaskMate menyediakan REST API untuk mengelola tugas.
 
 
 
+\## Docker Setup
+
+
+
+Build Docker image:
+
+
+
+docker build -t taskmate .
+
+
+
+Run Docker container:
+
+
+
+docker run -d -p 5000:5000 --name taskmate-container taskmate
+
+
+
+Open the application:
+
+
+
+http://localhost:5000
+
+
+
+
+
 
 
