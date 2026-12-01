@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMate - Manajemen Tugas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>TaskMate <span>✓</span></h1>
+                <p>Atur tugasmu, capai tujuanmu!</p>
+            </div>
+            <div class="date" id="currentDate"></div>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Tugas</h3>
+                <p id="totalTasks">0</p>
+            </div>
+            <div class="summary-card">
+                <h3>Belum Selesai</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+            <div class="summary-card">
+                <h3>Selesai</h3>
+                <p id="completedTasks">0</p>
+            </div>
+        </section>
+
+        <section class="task-form">
+            <h2>Tambah Tugas Baru</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Apa tugas yang ingin kamu kerjakan?"
+                    required
+                >
+
+                <textarea
+                    id="description"
+                    placeholder="Deskripsi tugas (opsional)"
+                ></textarea>
+
+                <select id="priority">
+                    <option value="Low">Prioritas Rendah</option>
+                    <option value="Normal" selected>Prioritas Normal</option>
+                    <option value="High">Prioritas Tinggi</option>
+                </select>
+
+                <button type="submit">+ Tambah Tugas</button>
+            </form>
+        </section>
+
+        <section class="task-list">
+            <div class="list-header">
+                <h2>Daftar Tugas</h2>
+
+                <select id="filter">
+                    <option value="all">Semua Tugas</option>
+                    <option value="pending">Belum Selesai</option>
+                    <option value="completed">Selesai</option>
+                </select>
+            </div>
+
+            <div id="taskContainer">
+                <p class="empty">Memuat tugas...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 TaskMate - Aplikasi Manajemen Tugas</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
