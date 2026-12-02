@@ -1,3 +1,8 @@
+## Identitas Mahasiswa
+- *Nama:* DANDY AGUNG APRILIANO
+- *NIM:* 2371020126
+- *Kelas:* 7E
+
 # TaskMate - Aplikasi Manajemen Tugas
 
 TaskMate adalah aplikasi web sederhana untuk membantu pengguna mengelola tugas sehari-hari.
