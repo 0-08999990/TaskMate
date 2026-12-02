@@ -3,6 +3,12 @@
 - *NIM:* 2371020126
 - *Kelas:* 7E
 
+## Tuatan
+lnk repostrori gt hub 
+https://github.com/0-08999990/TaskMate
+link vidio tutorial
+https://drive.google.com/file/d/1_obS0a7FU3xwi-VYEfnYeyc3Am2xhHSK/view?usp=drive_link
+
 # TaskMate - Aplikasi Manajemen Tugas
 
 TaskMate adalah aplikasi web sederhana untuk membantu pengguna mengelola tugas sehari-hari.
